@@ -24,7 +24,7 @@ already have acted on it — so it stays in the chart beside the correction. A
 standard retrieval-augmented assistant then sees two nearly identical records and
 can happily answer with the withdrawn value, with a citation to prove it.
 
-We call this the **supersession problem**. SoloPrac stores every correction as a
+We call this **supersession problem**. SoloPrac stores every correction as a
 new append-only event that points at the event it replaces. Validity is derived
 at read time, never stored as a status flag. Ask about today and the answer uses
 the current value. Ask about last spring and the answer reconstructs what the
